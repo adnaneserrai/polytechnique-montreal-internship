@@ -1,6 +1,6 @@
-# CoDesignAI — Summer 2026 internship
+# Polytechnique Montréal Internship — Summer 2026
 
-> **CoDesignAI** is a startup affiliated with **Polytechnique Montréal**.
+> Security & backend internship at a startup affiliated with **Polytechnique Montréal** (CoDesignAI).
 > Backend & security engineering intern, June to August 2026, Montréal.
 
 This repository is a write-up of my three-month internship (June to August
